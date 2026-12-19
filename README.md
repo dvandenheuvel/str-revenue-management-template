@@ -94,6 +94,9 @@ Work down the list in order. Don't skip steps.
 - Overrides or settings changed without an approved change (including the pricing tool's own defaults switching back on)
 - Holiday dates that still allow check-in
 - **Last-booked date** per property; 14+ days with no new booking is a flag
+- **Floors vs the pricing model:** any month with 3+ open nights sitting at the floor — list the floor, the night count, and the pricing tool's unconstrained recommendation (range and average). Context to weigh against that month's listed ÷ needed (§3c), **never an automatic cut proposal.**
+- **Comp positioning in high-occupancy months** (months above ~70% occupancy last year): own average vs the comp set's 50th/75th/90th percentiles; every night priced above the comp 90th, with its ratio; and a step-down-to-75th proposal tied to that month's pace trigger date (§9). Name the comp set used and **flag if it changes between runs.**
+- These lines appear every day, even with zero new bookings, so trends show up without extra noise.
 
 **G3. Holidays.** Block check-in on Thanksgiving, Christmas, New Year's Day, Easter and July 4th (a stay can run through it). **Exempt every tagged holiday/event date from day-of-week, occupancy-based and last-minute adjustments** — four cuts stacking on Thanksgiving is a rule problem, not a demand signal.
   - Where it lives: a check-in restriction on the date in PriceLabs (date override → check-in) or the PMS. ⚠ The PriceLabs API writes only date, min stay, check-in and check-out — on a date that already has a min/fixed price override, add the restriction in the PriceLabs calendar instead so the price isn't wiped.
