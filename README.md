@@ -97,7 +97,7 @@ Work down the list in order. Don't skip steps.
 
 **G3. Holidays.** Block check-in on Thanksgiving, Christmas, New Year's Day, Easter and July 4th (a stay can run through it). **Exempt every tagged holiday/event date from day-of-week, occupancy-based and last-minute adjustments** — four cuts stacking on Thanksgiving is a rule problem, not a demand signal.
   - Where it lives: a check-in restriction on the date in PriceLabs (date override → check-in) or the PMS. ⚠ The PriceLabs API writes only date, min stay, check-in and check-out — on a date that already has a min/fixed price override, add the restriction in the PriceLabs calendar instead so the price isn't wiped.
-  - Confirm cleaner availability before blocking, since a stay can still end on the day after.
+  - Check-outs can still land on the holiday, so confirm whether your cleaners work it.
 
 **G4. Approval before execution.** Analyze → table of proposed changes with rationale (before → after, with dollars) → approve → re-read the live value → execute → read back.
 
