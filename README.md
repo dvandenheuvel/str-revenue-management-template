@@ -96,6 +96,8 @@ Work down the list in order. Don't skip steps.
 - **Last-booked date** per property; 14+ days with no new booking is a flag
 
 **G3. Holidays.** Block check-in on Thanksgiving, Christmas, New Year's Day, Easter and July 4th (a stay can run through it). **Exempt every tagged holiday/event date from day-of-week, occupancy-based and last-minute adjustments** — four cuts stacking on Thanksgiving is a rule problem, not a demand signal.
+  - Where it lives: a check-in restriction on the date in PriceLabs (date override → check-in) or the PMS. ⚠ The PriceLabs API writes only date, min stay, check-in and check-out — on a date that already has a min/fixed price override, add the restriction in the PriceLabs calendar instead so the price isn't wiped.
+  - Confirm cleaner availability before blocking, since a stay can still end on the day after.
 
 **G4. Approval before execution.** Analyze → table of proposed changes with rationale (before → after, with dollars) → approve → re-read the live value → execute → read back.
 
@@ -237,6 +239,15 @@ Quarterly, and before peak loads:
 - One property name and one review basis across the site, Airbnb and Vrbo.
 - Listing copy matches the building (capacity, baths, beds).
 - Read the first quote on each channel for ~10 date ranges.
+
+---
+
+## Considered and not adopted
+
+Ideas reviewed and deliberately left out, so they don't get re-proposed:
+- **1-night Fri/Sat orphans at a premium** — conflicts with the family-first rule (no 1-night weekend arrivals).
+- **LOS discounts on the booking site, or a booking-site base set below the pricing tool's** — LOS stays in one place, and a lower channel base is what guests see if sync stalls.
+- **A default extra-night upsell at a deep discount (~30%)** — offered case by case on orphan nights instead, inside the 10–20% gap range.
 
 ---
 
